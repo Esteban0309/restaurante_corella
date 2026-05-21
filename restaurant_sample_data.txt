@@ -1,0 +1,20 @@
+LA ESTACION DEL SABOR
+
+CATEGORÍAS:
+- Entradas
+- Platos Fuertes
+- Bebidas
+- Postres
+- Combos
+
+PRODUCTOS:
+1. Hamburguesa Especial - $6.99
+2. Encebollado Mixto - $5.50
+3. Arroz con Camarón - $8.75
+4. Lomo Saltado - $9.25
+5. Jugo Natural - $2.50
+6. Cheesecake - $3.99
+
+HORARIO:
+Lunes a Domingo
+10:00 AM - 11:00 PM
